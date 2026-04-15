@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "362074812255",
+    "firebase_url": "https://practisesampleauthwithblocapp-default-rtdb.firebaseio.com",
+    "project_id": "practisesampleauthwithblocapp",
+    "storage_bucket": "practisesampleauthwithblocapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362074812255:android:017fdcb936985241e050ea",
+        "android_client_info": {
+          "package_name": "com.example.practise_live_chat_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAayn-JN9oQnRhbisJ01H5v0481B1oLBvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
