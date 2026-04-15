@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAkFt6kDuczNKTu8lVIYU3pIJvN8uYrZQo',
+    apiKey: '', // Enter apiKey 
     appId: '1:362074812255:web:f985b3b03ed64758e050ea',
     messagingSenderId: '362074812255',
     projectId: 'practisesampleauthwithblocapp',
@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAayn-JN9oQnRhbisJ01H5v0481B1oLBvo',
+    apiKey: '',// Enter apiKey 
     appId: '1:362074812255:android:017fdcb936985241e050ea',
     messagingSenderId: '362074812255',
     projectId: 'practisesampleauthwithblocapp',
@@ -60,7 +60,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCjCNnDn0ZOtTqLWmCnzmYbqsd-o-MaPGk',
+    apiKey: '', // Enter apiKey 
     appId: '1:362074812255:ios:dcc34e4aa703fedfe050ea',
     messagingSenderId: '362074812255',
     projectId: 'practisesampleauthwithblocapp',
@@ -70,7 +70,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCjCNnDn0ZOtTqLWmCnzmYbqsd-o-MaPGk',
+    apiKey: '',// Enter apiKey 
     appId: '1:362074812255:ios:dcc34e4aa703fedfe050ea',
     messagingSenderId: '362074812255',
     projectId: 'practisesampleauthwithblocapp',
@@ -80,7 +80,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAkFt6kDuczNKTu8lVIYU3pIJvN8uYrZQo',
+    apiKey: '',// Enter apiKey 
     appId: '1:362074812255:web:3ef3f020c1a258c7e050ea',
     messagingSenderId: '362074812255',
     projectId: 'practisesampleauthwithblocapp',
